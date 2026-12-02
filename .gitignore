@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+#data/raw/
+#data/processed/
+#data/prepared/
+#data/qc/
+#data/recording_log.csv
+#data/recording_manifest.csv
+models/
+checkpoints/
+results/generated/
+results/embeddings/
+results/listening/audio/
+results/listening/blind_key.csv

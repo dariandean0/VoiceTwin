@@ -1,0 +1,346 @@
+id,split,text
+train_001,train,The weather cleared up just as we arrived at the park.
+train_002,train,I forgot my notebook at home and had to borrow some paper.
+train_003,train,The bus was running a few minutes late this afternoon.
+train_004,train,My friend suggested trying a different restaurant after class.
+train_005,train,We spent the evening comparing photographs from our trip.
+train_006,train,The new coffee shop opened across the street last Friday.
+train_007,train,I usually listen to music while organizing my desk.
+train_008,train,The little bookstore has a surprisingly large history section.
+train_009,train,I made breakfast before checking my messages this morning.
+train_010,train,My camera battery died right before the sunset.
+train_011,train,It was difficult to hear the announcement over the crowd.
+train_012,train,The blue jacket was hanging behind the kitchen door.
+train_013,train,I always double-check the address before leaving the house.
+train_014,train,We found a quiet trail just outside the city.
+train_015,train,The meeting started late because the projector stopped working.
+train_016,train,"After the storm, the air smelled fresh and cool."
+train_017,train,A small dog waited patiently beside the sidewalk.
+train_018,train,I wrote down three ideas before opening my laptop.
+train_019,train,The museum exhibit featured paintings from several countries.
+train_020,train,Tomorrow I want to take a few portraits near the river.
+train_021,train,The package arrived sooner than I expected.
+train_022,train,She brought an extra umbrella in case it rained.
+train_023,train,We ordered sandwiches and sat outside in the shade.
+train_024,train,The lecture introduced a problem I had never considered.
+train_025,train,He carefully adjusted the tripod before taking the picture.
+train_026,train,Our neighbor grows tomatoes and peppers in the garden.
+train_027,train,The flight was delayed because of heavy fog.
+train_028,train,I packed a warm sweater for the weekend.
+train_029,train,The answer became obvious after we drew a diagram.
+train_030,train,Please turn the volume down while I finish this call.
+train_031,train,The train crossed the bridge just before midnight.
+train_032,train,I watched the sunrise from the balcony yesterday.
+train_033,train,This recipe tastes better with fresh lemons.
+train_034,train,We practiced the presentation together after dinner.
+train_035,train,The old bicycle needs a new tire and a little paint.
+train_036,train,I had to restart the computer after the update.
+train_037,train,A gentle breeze moved the curtains near the window.
+train_038,train,The short documentary explained how coral reefs grow.
+train_039,train,We stopped for water before climbing the final hill.
+train_040,train,I sent the revised document to my teammates.
+train_041,train,The bright orange sign was easy to spot from the road.
+train_042,train,"Every winter, our family makes soup on cold evenings."
+train_043,train,It took several attempts to solve the coding problem.
+train_044,train,The cat curled up beside the heater and fell asleep.
+train_045,train,I prefer to arrive early when I have an appointment.
+train_046,train,My phone showed a reminder about the appointment.
+train_047,train,A group of students waited outside the lecture hall.
+train_048,train,The curtains blocked most of the afternoon sunlight.
+train_049,train,The park has a beautiful path along the lake.
+train_050,train,I used a clean towel to dry the glass.
+train_051,train,We wanted a simple design without too many buttons.
+train_052,train,He checked the map before choosing a new route.
+train_053,train,The library was quieter than usual on Sunday.
+train_054,train,The photograph looked sharper after a small adjustment.
+train_055,train,I left a note on the table for my roommate.
+train_056,train,The flowers opened after several days of warm weather.
+train_057,train,A yellow taxi stopped near the corner.
+train_058,train,The basketball game went into overtime last night.
+train_059,train,We compared two solutions and selected the simpler one.
+train_060,train,The red mug had a small chip near its handle.
+train_061,train,I saved the files in a separate folder for safety.
+train_062,train,Everyone laughed when the microphone made a strange noise.
+train_063,train,The grocery store closes earlier during the holidays.
+train_064,train,My brother recommended a movie I had never seen.
+train_065,train,I tried to keep a steady pace during the run.
+train_066,train,The teacher asked us to explain our results.
+train_067,train,The hotel room overlooked a busy downtown street.
+train_068,train,We spent the afternoon exploring the science museum.
+train_069,train,She opened the window to let in some fresh air.
+train_070,train,The computer finished processing the file overnight.
+train_071,train,Our friends made plans for a weekend road trip.
+train_072,train,I noticed a colorful mural behind the cafe.
+train_073,train,The delivery truck stopped near the apartment building.
+train_074,train,We decided to walk because the destination was close.
+train_075,train,The soup was too hot to eat immediately.
+train_076,train,The photographer waited until the clouds moved away.
+train_077,train,I finally found the charging cable in my backpack.
+train_078,train,The city lights reflected across the wet pavement.
+train_079,train,The new camera lens made the background look softer.
+train_080,train,A sudden gust of wind knocked over the empty chair.
+train_081,train,The software update introduced several useful shortcuts.
+train_082,train,I kept the receipt in case I needed a refund.
+train_083,train,We visited a small beach near the northern coast.
+train_084,train,The music faded as the final scene ended.
+train_085,train,I prefer reading detailed instructions before starting.
+train_086,train,The hikers reached the campsite before dark.
+train_087,train,I wrote a short summary at the end of the report.
+train_088,train,The street became crowded after the concert finished.
+train_089,train,A few minutes of practice helped me feel more confident.
+train_090,train,The teacher explained the difference using a simple example.
+train_091,train,Our team scheduled another meeting for Thursday afternoon.
+train_092,train,"The first attempt failed, but the second one worked."
+train_093,train,I put my headphones away before the conversation started.
+train_094,train,There was a long line at the bakery this morning.
+train_095,train,We took another photograph with better lighting.
+train_096,train,The remote control was underneath the couch cushion.
+train_097,train,I want to learn how to edit short cinematic videos.
+train_098,train,The rain stopped before we reached the parking lot.
+train_099,train,My notes were easier to read after I organized them.
+train_100,train,The room sounded different after we closed the curtains.
+train_101,train,I took several photographs near the quiet waterfront before heading home.
+train_102,train,I took several photographs near a crowded city market before heading home.
+train_103,train,I took several photographs near a peaceful mountain trail before heading home.
+train_104,train,I took several photographs near the university library before heading home.
+train_105,train,I took several photographs near a small photography studio before heading home.
+train_106,train,I took several photographs near a neighborhood park before heading home.
+train_107,train,I took several photographs near the local train station before heading home.
+train_108,train,I took several photographs near a bright art gallery before heading home.
+train_109,train,I took several photographs near an old stone bridge before heading home.
+train_110,train,I took several photographs near the community garden before heading home.
+train_111,train,"I accidentally left my sunglasses in the car, so I had to walk back for them."
+train_112,train,Did anyone remember to bring the charging cable for the camera?
+train_113,train,The smallest details often make the biggest difference in a photograph.
+train_114,train,Yesterday's lecture was more interesting than I expected it to be.
+train_115,train,Please turn the volume down a little; I'm trying to concentrate.
+train_116,train,A bright yellow taxi pulled over just as the light turned green.
+train_117,train,We spent almost an hour searching for the right trail entrance.
+train_118,train,What would you do if your flight was suddenly canceled?
+train_119,train,"The soup smelled amazing, even though I couldn't identify all the spices."
+train_120,train,I almost forgot to send the email before the deadline.
+train_121,train,My brother insists that pineapple belongs on every pizza.
+train_122,train,"Some mornings, I prefer a quiet walk to a crowded gym."
+train_123,train,The elevator stopped on every floor before reaching the lobby.
+train_124,train,Have you tried taking pictures just after the sun goes down?
+train_125,train,I was surprised by how quickly the entire room went silent.
+train_126,train,The little blue notebook contained sketches from our last vacation.
+train_127,train,"She explained the instructions twice, but I still missed one step."
+train_128,train,How much time do we have before the next train leaves?
+train_129,train,The bakery on the corner sells fresh bread every afternoon.
+train_130,train,I usually start with a rough draft and improve it as I go.
+train_131,train,"If the weather stays clear, we can visit the botanical garden tomorrow."
+train_132,train,The presenter paused to answer a question from the back row.
+train_133,train,I had to restart my laptop after the update finished installing.
+train_134,train,Can you hear the difference between these two audio recordings?
+train_135,train,A strong breeze pushed the clouds across the mountains.
+train_136,train,The cashier handed me a receipt that was almost two feet long.
+train_137,train,I never realized how complicated a simple recipe could become.
+train_138,train,A few people waited outside while the restaurant prepared their table.
+train_139,train,"This weekend, I want to photograph the city before sunrise."
+train_140,train,Why does my phone always lose signal in this building?
+train_141,train,We opened the windows because the kitchen was getting too warm.
+train_142,train,I left the package near the front door for you to pick up.
+train_143,train,That movie had an ending I genuinely did not see coming.
+train_144,train,Would you rather travel by train or drive along the coast?
+train_145,train,The little dog barked once and then went back to sleep.
+train_146,train,I finally figured out why the microphone sounded so muffled.
+train_147,train,They decorated the room with paper lanterns and tiny white lights.
+train_148,train,We took a different route because the bridge was closed.
+train_149,train,What time did you say the photography exhibition begins?
+train_150,train,The coffee tasted bitter until I added a little more milk.
+train_151,train,My headphones disappeared underneath a pile of clean laundry.
+train_152,train,The audience laughed before the comedian finished the sentence.
+train_153,train,I read the directions carefully and still assembled the shelf backward.
+train_154,train,Could you move that chair a few inches to the left?
+train_155,train,Fresh snow covered the sidewalks when I woke up this morning.
+train_156,train,The new restaurant has an outdoor patio overlooking the river.
+train_157,train,I kept the old ticket because it reminded me of the trip.
+train_158,train,How did you manage to solve that problem so quickly?
+train_159,train,A distant bell rang while we walked through the empty courtyard.
+train_160,train,The photographer adjusted the lens to bring the background into focus.
+train_161,train,I wasn't sure whether the message had actually been delivered.
+train_162,train,"The apples were crunchy, sweet, and a little sour."
+train_163,train,Someone left their umbrella behind after the meeting ended.
+train_164,train,Is there enough room in your backpack for another water bottle?
+train_165,train,"I wanted to go hiking, but the forecast predicted heavy rain."
+train_166,train,The library was unusually busy for a Friday afternoon.
+train_167,train,We found a handwritten note tucked inside the second drawer.
+train_168,train,My favorite part of the trip was watching the lights come on at dusk.
+train_169,train,Did you notice that the painting looks different from this angle?
+train_170,train,The doctor asked me to take a deep breath and relax.
+train_171,train,Our group compared three different approaches before choosing one.
+train_172,train,The bicycle chain slipped off while I was crossing the intersection.
+train_173,train,I wish I had brought a warmer jacket for the evening.
+train_174,train,The station announcement was hard to understand over the background noise.
+train_175,train,She laughed when she realized she had called the wrong number.
+train_176,train,Can we finish this section before taking a short break?
+train_177,train,The fresh strawberries smelled wonderful at the farmers market.
+train_178,train,A small wooden bridge connected the two sides of the garden.
+train_179,train,I changed the camera settings because the room was getting darker.
+train_180,train,Don't forget to save your progress before closing the application.
+train_181,train,We watched the clouds gather above the lake in the distance.
+train_182,train,Do you think this microphone captures my voice clearly enough?
+train_183,train,The map showed a shortcut through an old residential neighborhood.
+train_184,train,It took several attempts to get the exposure just right.
+train_185,train,Everyone cheered when the final score appeared on the screen.
+train_186,train,The glass of water was sitting dangerously close to my keyboard.
+train_187,train,What happens if we increase the amount of training data?
+train_188,train,I was halfway home when I remembered the forgotten grocery bag.
+train_189,train,The quiet café had soft music and comfortable chairs near the window.
+train_190,train,Her explanation made more sense after she showed us an example.
+train_191,train,Could we schedule the next meeting for sometime after lunch?
+train_192,train,The sunset turned the edges of the clouds pink and orange.
+train_193,train,I packed two pairs of shoes even though I only needed one.
+train_194,train,A narrow path led from the parking lot to the waterfall.
+train_195,train,I don't know why the computer keeps making that strange noise.
+train_196,train,The waiter recommended a dish I had never heard of before.
+train_197,train,Have you ever tried recording a voiceover in a completely silent room?
+train_198,train,"The rain started suddenly, and everyone hurried beneath the awning."
+train_199,train,"I wanted to understand the result, not just memorize the answer."
+train_200,train,The old photograph was slightly faded but still looked beautiful.
+train_201,train,Please remind me to return those books before Wednesday.
+train_202,train,They were already cleaning the tables when we arrived for dinner.
+train_203,train,How would you describe the sound of waves against the rocks?
+train_204,train,We borrowed a tripod because neither of us could hold the camera steady.
+train_205,train,The elevator doors opened to reveal a surprisingly empty hallway.
+train_206,train,I checked the temperature before deciding what to wear outside.
+train_207,train,This explanation seems straightforward until you try a real example.
+train_208,train,I found a tiny handwritten recipe inside my grandmother's cookbook.
+train_209,train,Would it be easier to meet online instead of in person?
+train_210,train,The musicians practiced quietly while the audience found their seats.
+train_211,train,A curious cat followed us halfway down the sidewalk.
+train_212,train,I forgot to set an alarm and woke up later than planned.
+train_213,train,The next bus should arrive in about seven minutes.
+train_214,train,Can you explain why the two recordings sound slightly different?
+train_215,train,We laughed about the mistake for the rest of the afternoon.
+train_216,train,A thin layer of fog covered the park early in the morning.
+train_217,train,I noticed a scratch on the lens after unpacking my bag.
+train_218,train,That might be the most colorful mural I've ever seen.
+train_219,train,Please leave enough space between the chairs for people to walk through.
+train_220,train,Where did you put the extra memory card for the camera?
+train_221,train,A sudden gust of wind scattered the papers across the desk.
+train_222,train,The documentary made me think about a place I'd never visited.
+train_223,train,I ordered something different because my usual choice was unavailable.
+train_224,train,We reached the viewpoint just as the first stars became visible.
+train_225,train,I can't decide whether this picture looks better in color or black and white.
+train_226,train,Someone knocked on the door while I was recording my presentation.
+train_227,train,The instructions mentioned one important detail that I almost overlooked.
+train_228,train,Have you heard the new song they played on the radio yesterday?
+train_229,train,He kept asking questions until the whole process finally made sense.
+train_230,train,The temperature dropped quickly once we stepped into the shade.
+train_231,train,"I thought the package would arrive tomorrow, but it came today."
+train_232,train,The streetlights reflected on the wet pavement after the storm.
+train_233,train,Why does the audio sound different through headphones and speakers?
+train_234,train,We shared a small dessert because neither of us was very hungry.
+train_235,train,I made a list of questions to ask before the interview.
+train_236,train,The river curved gently around a cluster of tall pine trees.
+train_237,train,The receptionist pointed us toward the conference room upstairs.
+train_238,train,I would have taken another photo if my battery hadn't died.
+train_239,train,Could you repeat the last part a little more slowly?
+train_240,train,"The shelves were filled with puzzles, board games, and old magazines."
+train_241,train,My friend waved from across the platform as the train approached.
+train_242,train,We were excited to discover a quiet beach beyond the crowded boardwalk.
+train_243,train,The screen froze just as I tried to submit the assignment.
+train_244,train,Do you remember where we parked the car yesterday?
+train_245,train,I always feel more creative after spending some time outdoors.
+train_246,train,A delivery truck blocked the driveway for several minutes.
+train_247,train,The classroom became noticeably warmer as the afternoon went on.
+train_248,train,It sounded like someone was playing a violin in the next room.
+train_249,train,Can we compare the results before making a final decision?
+train_250,train,The trail was steeper than the map had suggested.
+train_251,train,I added a pinch of cinnamon to the oatmeal this morning.
+train_252,train,The little boy pointed excitedly at the airplane above us.
+train_253,train,We searched the menu for something without too much spice.
+train_254,train,I was trying to remember a name that was on the tip of my tongue.
+train_255,train,Would it be possible to move our appointment to Friday?
+train_256,train,The morning sunlight stretched across the wooden floor.
+train_257,train,We noticed the mistake only after printing the entire document.
+train_258,train,A sudden flash of lightning lit up the clouds over the city.
+train_259,train,I prefer taking several short breaks rather than one long break.
+train_260,train,The photographer asked everyone to look toward the window.
+train_261,train,Could you send me the final version when you're finished?
+train_262,train,I stopped at a corner shop to buy a bottle of sparkling water.
+train_263,train,The strange sound disappeared when I unplugged the old charger.
+train_264,train,No one expected the small team to win the competition.
+train_265,train,We could see the mountains clearly after the rain ended.
+train_266,train,What's the best way to organize all these audio files?
+train_267,train,"The restaurant was packed, so we decided to order takeout instead."
+train_268,train,I noticed the tiny reflections in the glasses only after editing the photo.
+train_269,train,My friend suggested leaving earlier to avoid the afternoon traffic.
+train_270,train,The new headphones fit comfortably but blocked out too much noise.
+train_271,train,I practiced the introduction several times before recording it.
+train_272,train,How long does it usually take you to get ready in the morning?
+train_273,train,The path split into two directions beside an old oak tree.
+train_274,train,I almost spilled my drink when the bus stopped suddenly.
+train_275,train,"The final presentation included graphs, audio examples, and a short demonstration."
+train_276,train,I'd like to try something different the next time we visit.
+train_277,train,The colorful lights gave the narrow street a completely different atmosphere.
+train_278,train,The blue notebook slipped out of my bag as I climbed the stairs.
+train_279,train,We finished editing the video just before midnight on Saturday.
+train_280,train,Have you ever noticed how your voice changes when you're tired?
+validation_001,validation,The silver train arrived at the station just after sunrise.
+validation_002,validation,I remembered to charge my phone before leaving for class.
+validation_003,validation,A quiet piano melody played in the next room.
+validation_004,validation,We organized the photographs by date and location.
+validation_005,validation,The orange bicycle was parked outside the grocery store.
+validation_006,validation,My friend explained the instructions in a different way.
+validation_007,validation,The clouds moved quickly across the bright afternoon sky.
+validation_008,validation,She carried two paper bags into the kitchen.
+validation_009,validation,I checked the microphone before starting the recording.
+validation_010,validation,The documentary focused on people who restore old buildings.
+validation_011,validation,We arrived early enough to find seats near the front.
+validation_012,validation,A new idea came to me during the walk home.
+validation_013,validation,The tiny bookstore sold maps and postcards by the counter.
+validation_014,validation,I adjusted the screen brightness to read the article.
+validation_015,validation,Our team reviewed the schedule before making a decision.
+validation_016,validation,The evening breeze made the room feel cooler.
+validation_017,validation,He carried the empty boxes into the storage room.
+validation_018,validation,I placed the keys in the same spot as yesterday.
+validation_019,validation,The museum guide pointed toward the final exhibition.
+validation_020,validation,We watched a short film about life in the desert.
+validation_021,validation,The blue notebook contained sketches from last summer.
+validation_022,validation,She recommended a quiet place to watch the sunset.
+validation_023,validation,I sent a message asking whether the meeting had moved.
+validation_024,validation,The photographer turned around to capture the reflection.
+validation_025,validation,We compared the two recordings using headphones.
+validation_026,validation,The traffic was unusually light on the way to campus.
+validation_027,validation,He carefully closed the door to avoid making noise.
+validation_028,validation,The warm bread smelled wonderful when it came out.
+validation_029,validation,I kept my voice relaxed during the practice recording.
+validation_030,validation,The temperature dropped sharply during the evening.
+validation_031,validation,We found a faster way to organize the files.
+validation_032,validation,The wooden bench overlooked a quiet patch of water.
+validation_033,validation,A sudden thunderstorm interrupted our afternoon plans.
+validation_034,validation,I explained the experiment to a friend over lunch.
+validation_035,validation,The camera focused on the person near the center.
+test_001,test,The photographer captured an incredible view of the mountains just before sunset.
+test_002,test,Please leave the blue folder on the desk beside the window.
+test_003,test,"At seven thirty, the train crossed the bridge into the city."
+test_004,test,I ordered a vegetable sandwich and a glass of cold water.
+test_005,test,The museum will close early because of tomorrow’s event.
+test_006,test,Our final presentation includes three charts and a short demonstration.
+test_007,test,A small brown dog ran across the empty basketball court.
+test_008,test,The new computer completed the difficult task in less than a minute.
+test_009,test,She carefully placed the camera inside its protective case.
+test_010,test,We walked through the quiet streets after the concert ended.
+test_011,test,The restaurant served fresh pasta with tomatoes and basil.
+test_012,test,"I forgot my umbrella, even though the forecast predicted rain."
+test_013,test,The science teacher showed us a model of the solar system.
+test_014,test,A beautiful reflection appeared on the surface of the lake.
+test_015,test,Could you remind me to send the report before Friday?
+test_016,test,The hiking trail was steeper than we originally expected.
+test_017,test,My favorite part of the trip was visiting the old lighthouse.
+test_018,test,"The package contained a charger, a notebook, and a small tripod."
+test_019,test,We should compare the results before deciding which model performed better.
+test_020,test,The singer paused briefly before starting the final verse.
+test_021,test,I spent thirty minutes editing the video on my laptop.
+test_022,test,The flight departed at nine fifteen on a cloudy morning.
+test_023,test,"The first paragraph was easy to understand, but the second was confusing."
+test_024,test,A group of visitors gathered near the entrance to the gallery.
+test_025,test,There were twelve colorful balloons tied to the wooden railing.
+test_026,test,The quiet apartment had large windows facing the west.
+test_027,test,My friend wanted to see the waterfall before it got dark.
+test_028,test,We tested the microphone again to make sure the recording was clear.
+test_029,test,The small bakery on the corner sells excellent cinnamon rolls.
+test_030,test,Every member of the group contributed to the final experiment.
