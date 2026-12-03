@@ -1,0 +1,319 @@
+W1203 15:33:37.925000 31280 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/Users/wanghaorui/Downloads/VoiceTwin-Starter/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Download Vocos from huggingface charactr/vocos-mel-24khz
+
+vocab :  /Users/wanghaorui/Downloads/VoiceTwin-Starter/.venv/lib/python3.11/site-packages/f5_tts/infer/examples/vocab.txt
+token :  custom
+model :  /Users/wanghaorui/.cache/huggingface/hub/models--SWivid--F5-TTS/snapshots/84e5a410d9cead4de2f847e7c9369a6440bdfaca/F5TTS_v1_Base/model_1250000.safetensors 
+
+Skipping existing test_001.wav
+Skipping existing test_002.wav
+[3/30] Generating test_003
+Converting audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 At seven thirty, the train crossed the bridge into the city.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.68s/it]100%|██████████| 1/1 [00:13<00:00, 13.68s/it]
+[4/30] Generating test_004
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 I ordered a vegetable sandwich and a glass of cold water.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.68s/it]100%|██████████| 1/1 [00:12<00:00, 12.68s/it]
+[5/30] Generating test_005
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 The museum will close early because of tomorrow’s event.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.63s/it]100%|██████████| 1/1 [00:12<00:00, 12.63s/it]
+[6/30] Generating test_006
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 Our final presentation includes three charts and a short demonstration.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:14<00:00, 14.32s/it]100%|██████████| 1/1 [00:14<00:00, 14.32s/it]
+[7/30] Generating test_007
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 A small brown dog ran across the empty basketball court.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.46s/it]100%|██████████| 1/1 [00:12<00:00, 12.46s/it]
+[8/30] Generating test_008
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 The new computer completed the difficult task in less than a minute.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.88s/it]100%|██████████| 1/1 [00:13<00:00, 13.88s/it]
+[9/30] Generating test_009
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 She carefully placed the camera inside its protective case.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.26s/it]100%|██████████| 1/1 [00:13<00:00, 13.26s/it]
+[10/30] Generating test_010
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 We walked through the quiet streets after the concert ended.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.16s/it]100%|██████████| 1/1 [00:13<00:00, 13.16s/it]
+[11/30] Generating test_011
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 The restaurant served fresh pasta with tomatoes and basil.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.70s/it]100%|██████████| 1/1 [00:12<00:00, 12.70s/it]
+[12/30] Generating test_012
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 I forgot my umbrella, even though the forecast predicted rain.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.30s/it]100%|██████████| 1/1 [00:13<00:00, 13.30s/it]
+[13/30] Generating test_013
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 The science teacher showed us a model of the solar system.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.69s/it]100%|██████████| 1/1 [00:12<00:00, 12.69s/it]
+[14/30] Generating test_014
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 A beautiful reflection appeared on the surface of the lake.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.87s/it]100%|██████████| 1/1 [00:12<00:00, 12.87s/it]
+[15/30] Generating test_015
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 Could you remind me to send the report before Friday?
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.20s/it]100%|██████████| 1/1 [00:12<00:00, 12.20s/it]
+[16/30] Generating test_016
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 The hiking trail was steeper than we originally expected.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.67s/it]100%|██████████| 1/1 [00:12<00:00, 12.67s/it]
+[17/30] Generating test_017
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 My favorite part of the trip was visiting the old lighthouse.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.11s/it]100%|██████████| 1/1 [00:13<00:00, 13.11s/it]
+[18/30] Generating test_018
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 The package contained a charger, a notebook, and a small tripod.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.55s/it]100%|██████████| 1/1 [00:13<00:00, 13.55s/it]
+[19/30] Generating test_019
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 We should compare the results before deciding which model performed better.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:14<00:00, 14.99s/it]100%|██████████| 1/1 [00:14<00:00, 14.99s/it]
+[20/30] Generating test_020
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 The singer paused briefly before starting the final verse.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.74s/it]100%|██████████| 1/1 [00:12<00:00, 12.74s/it]
+[21/30] Generating test_021
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 I spent thirty minutes editing the video on my laptop.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.25s/it]100%|██████████| 1/1 [00:12<00:00, 12.25s/it]
+[22/30] Generating test_022
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 The flight departed at nine fifteen on a cloudy morning.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.40s/it]100%|██████████| 1/1 [00:12<00:00, 12.40s/it]
+[23/30] Generating test_023
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 The first paragraph was easy to understand, but the second was confusing.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:14<00:00, 14.60s/it]100%|██████████| 1/1 [00:14<00:00, 14.60s/it]
+[24/30] Generating test_024
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 A group of visitors gathered near the entrance to the gallery.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.18s/it]100%|██████████| 1/1 [00:13<00:00, 13.18s/it]
+[25/30] Generating test_025
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 There were twelve colorful balloons tied to the wooden railing.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.29s/it]100%|██████████| 1/1 [00:13<00:00, 13.29s/it]
+[26/30] Generating test_026
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 The quiet apartment had large windows facing the west.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.22s/it]100%|██████████| 1/1 [00:12<00:00, 12.22s/it]
+[27/30] Generating test_027
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 My friend wanted to see the waterfall before it got dark.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:12<00:00, 12.64s/it]100%|██████████| 1/1 [00:12<00:00, 12.64s/it]
+[28/30] Generating test_028
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 We tested the microphone again to make sure the recording was clear.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.95s/it]100%|██████████| 1/1 [00:13<00:00, 13.95s/it]
+[29/30] Generating test_029
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 The small bakery on the corner sells excellent cinnamon rolls.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.23s/it]100%|██████████| 1/1 [00:13<00:00, 13.23s/it]
+[30/30] Generating test_030
+Converting audio...
+Using cached preprocessed reference audio...
+Using custom reference text...
+
+ref_text   The weather cleared up just as we arrived at the park. 
+gen_text 0 Every member of the group contributed to the final experiment.
+
+
+Generating audio in 1 batches...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.62s/it]100%|██████████| 1/1 [00:13<00:00, 13.62s/it]
+Generated audio folder: /Users/wanghaorui/Downloads/VoiceTwin-Starter/results/generated/zero_shot/speaker_1
