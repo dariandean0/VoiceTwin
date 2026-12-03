@@ -1,0 +1,17 @@
+speaker,condition,training_minutes,method,status,notes
+speaker_1,zero_shot,0,pretrained,incomplete,fixed reference audio
+speaker_1,lora_1min,1,LoRA,incomplete,adapter pilot
+speaker_1,lora_5min,5,LoRA,incomplete,
+speaker_1,lora_15min,15,LoRA,incomplete,
+speaker_2,zero_shot,0,pretrained,incomplete,
+speaker_2,lora_1min,1,LoRA,incomplete,
+speaker_2,lora_5min,5,LoRA,incomplete,
+speaker_2,lora_15min,15,LoRA,incomplete,
+speaker_3,zero_shot,0,pretrained,incomplete,
+speaker_3,lora_1min,1,LoRA,incomplete,
+speaker_3,lora_5min,5,LoRA,incomplete,
+speaker_3,lora_15min,15,LoRA,incomplete,
+speaker_4,zero_shot,0,pretrained,incomplete,
+speaker_4,lora_1min,1,LoRA,incomplete,
+speaker_4,lora_5min,5,LoRA,incomplete,
+speaker_4,lora_15min,15,LoRA,incomplete,
