@@ -10,7 +10,7 @@ __pycache__/
 #data/recording_manifest.csv
 models/
 checkpoints/
-results/generated/
-results/embeddings/
-results/listening/audio/
-results/listening/blind_key.csv
+#results/generated/
+#results/embeddings/
+#results/listening/audio/
+#results/listening/blind_key.csv
