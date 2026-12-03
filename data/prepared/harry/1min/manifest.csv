@@ -1,0 +1,7 @@
+id,split,text,audio_file,seconds
+train_001,train,The weather cleared up just as we arrived at the park.,/Users/wanghaorui/Downloads/VoiceTwin-Starter/data/processed/harry/train/train_001.wav,5.86
+train_002,train,I forgot my notebook at home and had to borrow some paper.,/Users/wanghaorui/Downloads/VoiceTwin-Starter/data/processed/harry/train/train_002.wav,4.683
+train_003__train_005,train,The bus was running a few minutes late this afternoon. My friend suggested trying a different restaurant after class. We spent the evening comparing photographs from our trip.,/Users/wanghaorui/Downloads/VoiceTwin-Starter/data/processed/harry/train/train_003__train_005.wav,12.416
+train_006__train_008,train,The new coffee shop opened across the street last Friday. I usually listen to music while organizing my desk. The little bookstore has a surprisingly large history section.,/Users/wanghaorui/Downloads/VoiceTwin-Starter/data/processed/harry/train/train_006__train_008.wav,13.035
+train_009__train_011,train,I made breakfast before checking my messages this morning. My camera battery died right before the sunset. It was difficult to hear the announcement over the crowd.,/Users/wanghaorui/Downloads/VoiceTwin-Starter/data/processed/harry/train/train_009__train_011.wav,12.171
+train_012__train_014,train,The blue jacket was hanging behind the kitchen door. I always double-check the address before leaving the house. We found a quiet trail just outside the city.,/Users/wanghaorui/Downloads/VoiceTwin-Starter/data/processed/harry/train/train_012__train_014.wav,12.864
