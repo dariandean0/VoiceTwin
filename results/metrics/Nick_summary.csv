@@ -1,5 +1,8 @@
 speaker,model,n_clips,mean_speaker_cosine,mean_sentence_wer
-Nick,lora_15min,30,0.6961,0.0231
-Nick,lora_1min,30,0.7004,0.0264
-Nick,lora_5min,30,0.7007,0.0671
-Nick,zero_shot,30,0.6725,0.0261
+nick,lora_15min,30,0.6961,
+nick,lora_1min,30,0.7004,
+nick,lora_5min,30,0.7007,
+nick,piper_pitchmatch_15min,30,0.0836,
+nick,piper_pitchmatch_1min,30,0.0444,
+nick,piper_pitchmatch_5min,30,0.069,
+nick,zero_shot,30,0.6725,
