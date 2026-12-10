@@ -1,2 +1,5 @@
 speaker,model,n_clips,mean_speaker_cosine,mean_sentence_wer
+harry,lora_15min,30,0.4257,0.0292
+harry,lora_1min,30,0.4234,0.0261
+harry,lora_5min,30,0.4272,0.0261
 harry,zero_shot,30,0.3752,0.0329
