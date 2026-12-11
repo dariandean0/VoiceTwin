@@ -1,0 +1,2 @@
+speaker,model,n_clips,mean_speaker_cosine,mean_sentence_wer
+ryan,zero_shot,30,0.7329,0.0355
