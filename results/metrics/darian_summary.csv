@@ -1,2 +1,5 @@
 speaker,model,n_clips,mean_speaker_cosine,mean_sentence_wer
+darian,lora_15min,30,0.778,0.0231
+darian,lora_1min,30,0.7763,0.0989
+darian,lora_5min,30,0.7777,0.0925
 darian,zero_shot,30,0.7648,0.0959
