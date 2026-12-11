@@ -1,2 +1,5 @@
 speaker,model,n_clips,mean_speaker_cosine,mean_sentence_wer
+ryan,lora_15min,30,0.7456,0.0264
+ryan,lora_1min,30,0.7399,0.0264
+ryan,lora_5min,30,0.7433,0.0264
 ryan,zero_shot,30,0.7329,0.0355
